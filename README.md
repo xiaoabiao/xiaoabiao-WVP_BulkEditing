@@ -1,5 +1,7 @@
 # 🎛️ WVP 国标平台 - 通道管理工具
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > 基于 WVP 开放 API 的通道批量管理桌面工具  
 > 支持批量修改通道名称、行政区域，支持 Excel 导入导出
 
@@ -105,4 +107,4 @@ pyinstaller -F -i XYY.ico -w -n "WVP通道管理工具" main.py
 
 ## 📜 开源协议
 
-本项目仅供学习参考
+本项目基于 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 发布。
